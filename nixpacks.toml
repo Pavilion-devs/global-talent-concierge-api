@@ -1,5 +1,5 @@
 [phases.setup]
-nixPkgs = ["python312", "tesseract", "gcc"]
+nixPkgs = ["python312", "python312Packages.pip", "tesseract", "gcc"]
 
 [phases.install]
-cmds = ["python3 -m pip install -r requirements.txt"]
+cmds = ["pip install --break-system-packages -r requirements.txt"]
