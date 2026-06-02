@@ -43,7 +43,7 @@ ngrok http 8000
 3. Click **Create Case Definition**
 4. Import the `maestro_case_definition.json` file
 5. Map the webhook URLs to your deployed server URL:
-   - Replace `https://<your-server>` with your actual server URL
+   - Replace `https://<YOUR_RAILWAY_URL_HERE>` with your actual server URL
 6. Publish the case definition
 
 ## Step 3: Configure Slack Integration
@@ -51,7 +51,7 @@ ngrok http 8000
 1. Create a Slack App at https://api.slack.com/apps
 2. Add Bot Token with `chat:write`, `chat:write.public`, `commands` scopes
 3. Enable **Interactivity** and set the Request URL to:
-   `https://<your-server>/api/slack/interactive`
+   `https://<YOUR_RAILWAY_URL_HERE>/api/slack/interactive`
 4. Install the app to your workspace
 5. Set environment variables on your server:
    ```
